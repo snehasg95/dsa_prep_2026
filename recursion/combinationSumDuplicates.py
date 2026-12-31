@@ -1,5 +1,8 @@
 class Solution:
     # Same concept as the regular sum, but the key here is the sorting, then while loop to skip duplicates as well as the condition for the choose and dont choose cases
+    # O(n log n)  +  O(n · 2ⁿ)  =  O(n · 2ⁿ)
+        # sort     +     backtracking
+        # So O(N * 2^n) dominates
     def combinationSum2(self, candidates: List[int], target: int) -> List[List[int]]:
 
         res = []
